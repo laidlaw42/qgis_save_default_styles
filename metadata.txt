@@ -1,0 +1,19 @@
+[general]
+name=Save & Restore Default Styles
+qgisMinimumVersion=3.0
+qgisMaximumVersion=4.99
+supportsQt6=yes
+description=Save or restore the default style for every loaded, visible and valid layer at once.
+about=Adds two toolbar buttons. "Save default style" saves the active style as the default for all loaded, visible and valid layers in one click. "Restore default style" re-applies each layer's saved default style. Both prompt whether to use the datasource database (e.g. a GeoPackage / PostGIS layer_styles table) or your local QGIS database. Layers whose provider cannot store styles in their datasource fall back to the local database automatically. Works on QGIS 3 (Qt5) and QGIS 4 (Qt6).
+version=1.1.1
+author=laidlaw42
+email=laidlaw@duck.com
+tracker=https://github.com/laidlaw42/qgis_save_default_styles/issues
+repository=https://github.com/laidlaw42/qgis_save_default_styles
+homepage=https://github.com/laidlaw42/qgis_save_default_styles
+icon=icon.svg
+experimental=False
+deprecated=False
+tags=style,default,symbology,layers,batch,layer_styles
+category=Plugins
+hasProcessingProvider=no
